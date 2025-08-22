@@ -1,0 +1,14 @@
+C:\Users\PauloBatistadaSilvaN\source\repos\ConsoleAppTeste\bin\Debug\net8.0\ConsoleAppTeste.exe
+C:\Users\PauloBatistadaSilvaN\source\repos\ConsoleAppTeste\bin\Debug\net8.0\ConsoleAppTeste.deps.json
+C:\Users\PauloBatistadaSilvaN\source\repos\ConsoleAppTeste\bin\Debug\net8.0\ConsoleAppTeste.runtimeconfig.json
+C:\Users\PauloBatistadaSilvaN\source\repos\ConsoleAppTeste\bin\Debug\net8.0\ConsoleAppTeste.dll
+C:\Users\PauloBatistadaSilvaN\source\repos\ConsoleAppTeste\bin\Debug\net8.0\ConsoleAppTeste.pdb
+C:\Users\PauloBatistadaSilvaN\source\repos\ConsoleAppTeste\obj\Debug\net8.0\ConsoleAppTeste.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PauloBatistadaSilvaN\source\repos\ConsoleAppTeste\obj\Debug\net8.0\ConsoleAppTeste.AssemblyInfoInputs.cache
+C:\Users\PauloBatistadaSilvaN\source\repos\ConsoleAppTeste\obj\Debug\net8.0\ConsoleAppTeste.AssemblyInfo.cs
+C:\Users\PauloBatistadaSilvaN\source\repos\ConsoleAppTeste\obj\Debug\net8.0\ConsoleAppTeste.csproj.CoreCompileInputs.cache
+C:\Users\PauloBatistadaSilvaN\source\repos\ConsoleAppTeste\obj\Debug\net8.0\ConsoleAppTeste.dll
+C:\Users\PauloBatistadaSilvaN\source\repos\ConsoleAppTeste\obj\Debug\net8.0\refint\ConsoleAppTeste.dll
+C:\Users\PauloBatistadaSilvaN\source\repos\ConsoleAppTeste\obj\Debug\net8.0\ConsoleAppTeste.pdb
+C:\Users\PauloBatistadaSilvaN\source\repos\ConsoleAppTeste\obj\Debug\net8.0\ConsoleAppTeste.genruntimeconfig.cache
+C:\Users\PauloBatistadaSilvaN\source\repos\ConsoleAppTeste\obj\Debug\net8.0\ref\ConsoleAppTeste.dll
